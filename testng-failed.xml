@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="com.listener.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="Test(failed)">
+    <classes>
+      <class name="com.testCases.test_01">
+        <methods>
+          <include name="pageInitialize"/>
+          <include name="addingCart9"/>
+          <include name="addingCart5"/>
+          <include name="addingCart6"/>
+          <include name="addingCart7"/>
+          <include name="addingCart8"/>
+          <include name="addingCart1" invocation-numbers="0"/>
+          <include name="addingCart2"/>
+          <include name="addingCart3"/>
+          <include name="addingCart4"/>
+        </methods>
+      </class> <!-- com.testCases.test_01 -->
+    </classes>
+  </test> <!-- Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

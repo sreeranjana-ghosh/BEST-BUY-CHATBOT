@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="10" passed="10" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-15T19:10:33 IST" name="Suite" finished-at="2025-09-15T19:12:12 IST" duration-ms="99254">
+    <groups>
+    </groups>
+    <test started-at="2025-09-15T19:10:33 IST" name="Test" finished-at="2025-09-15T19:12:12 IST" duration-ms="99254">
+      <class name="com.testCases.test_01">
+        <test-method is-config="true" signature="pageInitialize()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:10:33 IST" name="pageInitialize" finished-at="2025-09-15T19:10:42 IST" duration-ms="8616" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- pageInitialize -->
+        <test-method signature="addingCart()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:10:42 IST" name="addingCart" finished-at="2025-09-15T19:11:04 IST" duration-ms="21982" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart -->
+        <test-method signature="addingCart1(java.lang.String)[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:11:05 IST" name="addingCart1" data-provider="data" finished-at="2025-09-15T19:11:32 IST" duration-ms="26753" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Give The List of Products]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart1 -->
+        <test-method signature="addingCart2()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:11:32 IST" name="addingCart2" finished-at="2025-09-15T19:12:00 IST" duration-ms="28055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart2 -->
+        <test-method signature="addingCart3()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:01 IST" name="addingCart3" finished-at="2025-09-15T19:12:02 IST" duration-ms="1058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart3 -->
+        <test-method signature="addingCart4()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:03 IST" name="addingCart4" finished-at="2025-09-15T19:12:04 IST" duration-ms="984" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart4 -->
+        <test-method signature="addingCart5()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:04 IST" name="addingCart5" finished-at="2025-09-15T19:12:05 IST" duration-ms="764" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart5 -->
+        <test-method signature="addingCart6()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:06 IST" name="addingCart6" finished-at="2025-09-15T19:12:08 IST" duration-ms="2058" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart6 -->
+        <test-method signature="addingCart7()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:08 IST" name="addingCart7" finished-at="2025-09-15T19:12:09 IST" duration-ms="554" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart7 -->
+        <test-method signature="addingCart8()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:10 IST" name="addingCart8" finished-at="2025-09-15T19:12:10 IST" duration-ms="521" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart8 -->
+        <test-method signature="addingCart9()[pri:0, instance:com.testCases.test_01@291b4bf5]" started-at="2025-09-15T19:12:11 IST" name="addingCart9" finished-at="2025-09-15T19:12:12 IST" duration-ms="648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addingCart9 -->
+      </class> <!-- com.testCases.test_01 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
